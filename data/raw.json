@@ -20,7 +20,7 @@
   "category": "Mochila Cargueira",
   "link": "https://meli.la/1vkFCNb",
   "item_id": "MLB7562437460",
-  "pdp_url": "https://www.mercadolivre.com.br/mochila-cargueira-joyfox-655l-impermeavel-trilha-camping-viagem-reforcada-respiravel-tofynr-profissional/p/MLB65736009?matt_event_ts=1797692576484&matt_d2id=84f055ed-3e18-44a8-841c-35b6dfd3427f&matt_tracing_id=f5c00928-f401-4886-927a-9f261544a714",
+  "pdp_url": "https://www.mercadolivre.com.br/mochila-cargueira-joyfox-655l-impermeavel-trilha-camping-viagem-reforcada-respiravel-tofynr-profissional/p/MLB65736009?matt_event_ts=1798661269348&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=4e7e8236-b3a1-43ce-9c7b-7de69b5c7653",
   "thumb": [
    "987184-MLA107387862363_022026"
   ],
@@ -43,14 +43,14 @@
     }
    ]
   },
-  "checked_at": "2026-12-19"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Mochila Cargueira Intruder 60 Litros Viagem Camping Nautika",
   "category": "Mochila Cargueira",
   "link": "https://meli.la/1BaPFgS",
   "item_id": "MLB3336596355",
-  "pdp_url": "https://produto.mercadolivre.com.br/MLB-3336596355-mochila-cargueira-intruder-60-litros-viagem-camping-nautika-_JM?matt_event_ts=1798565030972&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=c2d83f19-6249-4591-b36c-1053121f5333",
+  "pdp_url": "https://produto.mercadolivre.com.br/MLB-3336596355-mochila-cargueira-intruder-60-litros-viagem-camping-nautika-_JM?searchVariation=177872988814&matt_event_ts=1798661271566&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=36c44fc2-dcf7-4516-b679-b49d50f77dfd",
   "thumb": [
    "800867-MLB69748505948_062023"
   ],
@@ -58,14 +58,28 @@
   "price": 439.99,
   "old_price": null,
   "discount": null,
-  "checked_at": "2026-12-29"
+  "installments_raw": {
+   "text": "8x {price} sem juros",
+   "no_interest": true,
+   "values": [
+    {
+     "key": "price",
+     "type": "price",
+     "price": {
+      "value": 55,
+      "currency": "BRL"
+     }
+    }
+   ]
+  },
+  "checked_at": "2026-12-30"
  },
  {
   "name": "New Hawaii Barraca Camping Automática 2 Pessoas 1200mm Impermeável Upf50+",
   "category": "Barraca",
   "link": "https://meli.la/19US1iZ",
   "item_id": "MLB6648015242",
-  "pdp_url": "https://www.mercadolivre.com.br/new-hawaii-barraca-camping-automatica-2-pessoas-1200mm-impermeavel-upf50/p/MLB68350399?matt_event_ts=1798565032916&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=72b771cf-2c0b-4e83-951b-8a7a90d5160c",
+  "pdp_url": "https://www.mercadolivre.com.br/new-hawaii-barraca-camping-automatica-2-pessoas-1200mm-impermeavel-upf50/p/MLB68350399?matt_event_ts=1798661273842&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=cd5e665b-2ed7-4463-882b-f488ea22958b",
   "thumb": [
    "680587-MLA110663764819_042026"
   ],
@@ -88,44 +102,47 @@
     }
    ]
   },
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Barraca Joyfox Para 2 Pessoas, Impermeável 3500mm e Ultraleve",
   "category": "Barraca",
   "link": "https://meli.la/13MSwEB",
   "item_id": "MLB5164630913",
-  "pdp_url": "https://www.mercadolivre.com.br/barraca-joyfox-para-2-pessoas-impermeavel-3500mm-e-ultraleve/p/MLB37800539?matt_event_ts=1798565034950&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=2656d9d7-d819-4793-833b-05acae09a6ce",
+  "pdp_url": "https://www.mercadolivre.com.br/barraca-joyfox-para-2-pessoas-impermeavel-3500mm-e-ultraleve/p/MLB37800539?matt_event_ts=1798661276018&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=3e35295b-6b9c-4f7f-91c2-0cecd8cad0fa",
   "thumb": [
    "904546-MLA100947798332_122025"
   ],
   "badge": "{black_friday_icon} OFERTA IMPERDÍVEL",
   "ml_title": "Barraca Joyfox Para 2 Pessoas, Impermeável 3500mm e Ultraleve",
-  "price": 395.12,
+  "price": 355.61,
   "old_price": 449,
-  "discount": "12% OFF",
+  "discount": "20% OFF no Pix",
   "installments_raw": {
-   "text": "12x {price}",
+   "text": "ou {price_total} em outros meios",
    "no_interest": false,
    "values": [
     {
-     "key": "price",
+     "key": "price_total",
      "type": "price",
      "price": {
-      "value": 38.65,
+      "value": 395.12,
       "currency": "BRL"
+     },
+     "styles": {
+      "color": "primary"
      }
     }
    ]
   },
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Barraca Camping Windy 1 Pessoa Ntk Acampamento Impermeável Cor Laranja",
   "category": "Barraca",
   "link": "https://meli.la/1eHU6qb",
   "item_id": "MLB4847124075",
-  "pdp_url": "https://www.mercadolivre.com.br/barraca-camping-windy-1-pessoa-ntk-acampamento-impermeavel-cor-laranja/p/MLB50874383?pdp_filters=item_id%3AMLB4847124075&matt_event_ts=1798565036868&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=6fe851b3-a194-4e83-b3ce-6f6e4856c893",
+  "pdp_url": "https://www.mercadolivre.com.br/barraca-camping-windy-1-pessoa-ntk-acampamento-impermeavel-cor-laranja/p/MLB50874383?pdp_filters=item_id%3AMLB4847124075&matt_event_ts=1798661278136&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=759c5133-d953-4ee1-8f70-b03205b6575a",
   "thumb": [
    "888973-MLA99370431966_112025"
   ],
@@ -147,30 +164,30 @@
     }
    ]
   },
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Cobertor Fleece De Camping - Cor Cinza",
   "category": "Cobertor",
   "link": "https://meli.la/1AH1BAm",
   "item_id": "MLB5002632688",
-  "pdp_url": "https://www.mercadolivre.com.br/cobertor-fleece-de-camping-cor-cinza/p/MLB32546747?matt_event_ts=1798565038994&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=fb6ad8cc-0b00-454f-9fae-262d7ec1817f",
+  "pdp_url": "https://www.mercadolivre.com.br/cobertor-fleece-de-camping-cor-cinza/p/MLB32546747?matt_event_ts=1798661280449&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=0ba29b6f-acc5-4fdf-ba99-991190ec7789",
   "thumb": [
    "715589-MLU74479052537_022024"
   ],
-  "badge": "MAIS VENDIDO",
+  "badge": "{black_friday_icon} OFERTA IMPERDÍVEL",
   "ml_title": "Cobertor Fleece De Camping - Cor Cinza",
   "price": 79.99,
   "old_price": 100.99,
   "discount": "20% OFF",
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Coberta Manta Soft Solteiro Microfibra Anti-alérgica",
   "category": "Cobertor",
   "link": "https://meli.la/2dpniX9",
   "item_id": "MLB6482701282",
-  "pdp_url": "https://www.mercadolivre.com.br/coberta-manta-soft-solteiro-microfibra-anti-alergica-novo/up/MLBU3547403658?pdp_filters=item_id%3AMLB6482701282&matt_event_ts=1798565041055&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=7445c827-9739-4429-89c2-d804148e14ba",
+  "pdp_url": "https://www.mercadolivre.com.br/coberta-manta-soft-solteiro-microfibra-anti-alergica-novo/up/MLBU3547403658?pdp_filters=item_id%3AMLB6482701282&matt_event_ts=1798661282575&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=fd5464b3-4f7f-4133-bdd0-140807afa08a",
   "thumb": [
    "983440-MLB97006366608_112025"
   ],
@@ -179,7 +196,7 @@
   "price": 39.52,
   "old_price": 58.99,
   "discount": "33% OFF",
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Colchão Inflável Solteiro Com Bomba Inflador Camping Viagem",
@@ -201,22 +218,22 @@
   "category": "Colchão",
   "link": "https://meli.la/1qTvrq9",
   "item_id": "MLB4188864805",
-  "pdp_url": "https://www.mercadolivre.com.br/colchonete-inflavel-solteiro-joyfox-190x60cm-verde-com-travesseiro-e-bomba-manual/p/MLB45691791?pdp_filters=item_id%3AMLB4188864805&matt_event_ts=1798565045004&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=51d3ceea-954b-4c77-a374-f045c1d0b562",
+  "pdp_url": "https://produto.mercadolivre.com.br/MLB-4188864805-colchonete-inflavel-solteiro-joyfox-190x60cm-verde-com-travesseiro-e-bomba-manual-verde-musgo-_JM?matt_event_ts=1798661287322&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=74a57461-fc57-4e1d-9765-8f602f15f85c",
   "thumb": [
    "923172-MLA104867049147_012026"
   ],
-  "ml_title": "Colchonete Inflável Solteiro Joyfox 190x60cm Verde Com Travesseiro e Bomba Manual",
-  "price": 154,
-  "old_price": 199,
-  "discount": "22% OFF",
-  "checked_at": "2026-12-29"
+  "ml_title": "Colchonete Inflável Solteiro Joyfox 190x60cm Verde Com Travesseiro E Bomba Manual Verde-musgo",
+  "price": 199,
+  "old_price": null,
+  "discount": null,
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Colchão Inflável Solteiro De Luxo Com Bomba Recarregável Portátil Integrada, Completo Com Almofada E Bolsa De Armazenamento Joyfox",
   "category": "Colchão",
   "link": "https://meli.la/1Fg86tw",
   "item_id": "MLB5246422811",
-  "pdp_url": "https://produto.mercadolivre.com.br/MLB-5246422811-colcho-inflavel-solteiro-de-luxo-com-bomba-recarregavel-portatil-integrada-completo-com-almofada-e-bolsa-de-armazenamento-joyfox-verde-_JM?matt_event_ts=1798565046899&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=678ea5f1-9de0-451c-a1ef-ef8bb3053c08",
+  "pdp_url": "https://produto.mercadolivre.com.br/MLB-5246422811-colcho-inflavel-solteiro-de-luxo-com-bomba-recarregavel-portatil-integrada-completo-com-almofada-e-bolsa-de-armazenamento-joyfox-verde-_JM?matt_event_ts=1798661289560&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=4adde6f9-712a-4ee0-997a-e8f7dd1da1fd",
   "thumb": [
    "649740-MLA103077184579_122025"
   ],
@@ -224,14 +241,14 @@
   "price": 499,
   "old_price": null,
   "discount": null,
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Isolante Tapete Térmico Em Eva Para Camping Aluminizado",
   "category": "Isolante Térmico",
   "link": "https://meli.la/1Ag26Jd",
   "item_id": "MLB5146525377",
-  "pdp_url": "https://www.mercadolivre.com.br/isolante-termico-eva-aluminizado-nautika/p/MLB2043406862?matt_event_ts=1798565048906&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=c3833741-3f74-48f5-b898-71cf10f4841b",
+  "pdp_url": "https://www.mercadolivre.com.br/isolante-termico-eva-aluminizado-nautika/p/MLB2043406862?matt_event_ts=1798661291733&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=07a22715-efdd-4165-844a-252cdd8779f4",
   "thumb": [
    "634641-MLB116825861515_082026"
   ],
@@ -239,7 +256,7 @@
   "price": 116.74,
   "old_price": 152,
   "discount": "23% OFF",
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Isolante Térmico Dobrável Naturehike Egg Crate R.value 1.8",
@@ -275,7 +292,7 @@
   "category": "Isolante Térmico",
   "link": "https://meli.la/1Lzrc7W",
   "item_id": "MLB4883410887",
-  "pdp_url": "https://www.mercadolivre.com.br/isolante-termico-dobravel-solteiro-180x50-thor-azteq-xpe-8mm/up/MLBU4304490108?pdp_filters=item_id%3AMLB4883410887&matt_event_ts=1798565052866&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=cd29d583-5a27-4e0e-bb0e-502ed5b9d5b6",
+  "pdp_url": "https://www.mercadolivre.com.br/isolante-termico-dobravel-solteiro-180x50-thor-azteq-xpe-8mm/up/MLBU4304490108?pdp_filters=item_id%3AMLB4883410887&matt_event_ts=1798661296431&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=ccf60729-a7d4-4cbe-8631-9c7a548e0308",
   "thumb": [
    "834907-MLB114451762747_072026"
   ],
@@ -284,7 +301,7 @@
   "price": 98.79,
   "old_price": 103.99,
   "discount": "5% OFF",
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Camplivre Mochila De Hidratação Ataque 20l Camping Trilha",
@@ -326,7 +343,7 @@
   "category": "Mochila de Ataque",
   "link": "https://meli.la/24nVLeH",
   "item_id": "MLB6629771160",
-  "pdp_url": "https://produto.mercadolivre.com.br/MLB-6629771160-mochila-ntk-attack-air-x-30-litros-laranja-laranja-liso-_JM?matt_event_ts=1798565057021&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=35992f56-d78b-47c6-bc72-35556a6adf63",
+  "pdp_url": "https://produto.mercadolivre.com.br/MLB-6629771160-mochila-ntk-attack-air-x-30-litros-laranja-laranja-liso-_JM?matt_event_ts=1798661301127&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=b7922237-b6d2-4537-8859-ddf4198a566f",
   "thumb": [
    "949269-MLB110959813605_042026"
   ],
@@ -334,14 +351,14 @@
   "price": 439.99,
   "old_price": null,
   "discount": null,
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Mochila De Hidratação Bolsa De Agua 3 Litros Com Refil Incluso Bike Ciclismo Acampamento Corrida Trilha Caminhada Tumblr Cor Verde-escuro",
   "category": "Mochila de Ataque",
   "link": "https://meli.la/1GKpT9v",
   "item_id": "MLB4211027175",
-  "pdp_url": "https://www.mercadolivre.com.br/mochila-de-hidratacao-bolsa-de-agua-3-litros-com-refil-incluso-bike-ciclismo-acampamento-corrida-trilha-caminhada-tumblr-cor-verde-escuro/p/MLB54482054?pdp_filters=item_id%3AMLB4211027175&matt_event_ts=1798565059007&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=3ea29aa8-93dc-44be-8e24-31df25d7d63a",
+  "pdp_url": "https://www.mercadolivre.com.br/mochila-de-hidratacao-bolsa-de-agua-3-litros-com-refil-incluso-bike-ciclismo-acampamento-corrida-trilha-caminhada-tumblr-cor-verde-escuro/p/MLB54482054?pdp_filters=item_id%3AMLB4211027175&matt_event_ts=1798661303251&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=b339295e-25ab-41c0-8289-f4d66f7779f5",
   "thumb": [
    "940326-MLA96640653877_102025"
   ],
@@ -350,14 +367,14 @@
   "price": 107.29,
   "old_price": 139.99,
   "discount": "23% OFF",
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Refil Reservatório De Água 2l P/ Mochila Hidratação",
   "category": "Refil de água",
   "link": "https://meli.la/2A3aaDY",
   "item_id": "MLB6835439814",
-  "pdp_url": "https://www.mercadolivre.com.br/refil-reservatorio-de-agua-2l-p-mochila-hidratacao/p/MLB70114020?pdp_filters=item_id%3AMLB6835439814&matt_event_ts=1798565060903&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=12795713-807e-4769-a547-f8eec3a3ee70",
+  "pdp_url": "https://www.mercadolivre.com.br/refil-reservatorio-de-agua-2l-p-mochila-hidratacao/p/MLB70114020?pdp_filters=item_id%3AMLB6835439814&matt_event_ts=1798661305403&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=fadcfbef-0867-4e84-bce0-4398e5fa8699",
   "thumb": [
    "806387-MLA114304104184_082026"
   ],
@@ -365,14 +382,14 @@
   "price": 24.14,
   "old_price": 48.29,
   "discount": "50% OFF",
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Bastão De Caminhada Nautika Retrátil Sistema Anti-shock",
   "category": "Bastão de caminhada",
   "link": "https://meli.la/1j6taRn",
   "item_id": "MLB5982431770",
-  "pdp_url": "https://www.mercadolivre.com.br/bastao-de-caminhada-nautika-retratil-sistema-anti-shock/up/MLBU3641032482?pdp_filters=item_id%3AMLB5982431770&matt_event_ts=1798565062919&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=71422116-f534-413b-a698-5fa25fb99fd0",
+  "pdp_url": "https://www.mercadolivre.com.br/bastao-de-caminhada-nautika-retratil-sistema-anti-shock/up/MLBU3641032482?pdp_filters=item_id%3AMLB5982431770&matt_event_ts=1798661307587&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=79cba0ab-0d34-4835-9f7f-db0a77309632",
   "thumb": [
    "956766-MLB116172037302_092026"
   ],
@@ -381,14 +398,14 @@
   "price": 59.99,
   "old_price": 78.9,
   "discount": "23% OFF",
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Bastão De Caminhada Dobrável Antiderrapante Cajado Trekking",
   "category": "Bastão de caminhada",
   "link": "https://meli.la/1ubUqAr",
   "item_id": "MLB6452054768",
-  "pdp_url": "https://www.mercadolivre.com.br/bastao-de-caminhada-dobravel-antiderrapante-cajado-trekking/up/MLBU3837526489?pdp_filters=item_id%3AMLB6452054768&matt_event_ts=1798565064861&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=41b37a4f-ea29-4a1d-8072-f377e3b2f378",
+  "pdp_url": "https://www.mercadolivre.com.br/bastao-de-caminhada-dobravel-antiderrapante-cajado-trekking/up/MLBU3837526489?pdp_filters=item_id%3AMLB6452054768&matt_event_ts=1798661309729&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=05a26d19-3c67-41b6-92ec-8c6d0dadebe9",
   "thumb": [
    "916701-MLB111633569710_062026"
   ],
@@ -397,14 +414,14 @@
   "price": 63.99,
   "old_price": 99,
   "discount": "35% OFF",
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Cajado Madeira Legendário 160cm - Personlizado",
   "category": "Bastão de caminhada",
   "link": "https://meli.la/2zzHKBM",
   "item_id": "MLB7039319274",
-  "pdp_url": "https://www.mercadolivre.com.br/cajado-madeira-legendario-160m/up/MLBU4150582053?pdp_filters=item_id%3AMLB7039319274&matt_event_ts=1798565066836&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=5290bceb-b8ff-4358-8e1a-58852a327ce0",
+  "pdp_url": "https://www.mercadolivre.com.br/cajado-madeira-legendario-160m/up/MLBU4150582053?pdp_filters=item_id%3AMLB7039319274&matt_event_ts=1798661311879&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=9ee67d10-2f61-46d2-8b9b-cce89896941b",
   "thumb": [
    "678606-MLB117442460248_102026"
   ],
@@ -426,14 +443,14 @@
     }
    ]
   },
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Lanterna Cabeça Led Headlamp 140 Lumens Luz Vermelha Branca",
   "category": "Lanterna de cabeça",
   "link": "https://meli.la/2QND6hg",
   "item_id": "MLB846747425",
-  "pdp_url": "https://www.mercadolivre.com.br/lanterna-cabeca-led-headlamp-140-lumens-luz-vermelha-branca/up/MLBU1478466303?pdp_filters=item_id%3AMLB846747425&matt_event_ts=1798565068793&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=a429b251-ec10-4d65-b691-7a3f3113f084",
+  "pdp_url": "https://www.mercadolivre.com.br/lanterna-cabeca-led-headlamp-140-lumens-luz-vermelha-branca/up/MLBU1478466303?pdp_filters=item_id%3AMLB846747425&matt_event_ts=1798661314118&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=5bff9aae-2120-4226-bfdc-0ea24b9afcd0",
   "thumb": [
    "952643-MLB105502475374_012026"
   ],
@@ -441,14 +458,14 @@
   "price": 29.99,
   "old_price": null,
   "discount": null,
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Lanterna De Boné / Cabeça Nitecore Nu11 150 Lumens C/sensor",
   "category": "Lanterna de cabeça",
   "link": "https://meli.la/2tXPbeb",
   "item_id": "MLB7447185850",
-  "pdp_url": "https://www.mercadolivre.com.br/lanterna-de-bone-cabeca-nitecore-nu11-150-lumens-csensor/up/MLBU4781612241?pdp_filters=item_id%3AMLB7447185850&matt_event_ts=1798565070849&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=44a5f468-bd78-45c8-abaf-36d224b20167",
+  "pdp_url": "https://www.mercadolivre.com.br/lanterna-de-bone-cabeca-nitecore-nu11-150-lumens-csensor/up/MLBU4781612241?pdp_filters=item_id%3AMLB7447185850&matt_event_ts=1798661316307&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=b1709b6a-7352-4abf-a093-aa1bd423fcfc",
   "thumb": [
    "808463-MLB116371242873_082026"
   ],
@@ -470,14 +487,14 @@
     }
    ]
   },
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Lanterna Recarregável Led Boné Pescaria Ajustável Ciclismo",
   "category": "Lanterna de cabeça",
   "link": "https://meli.la/1mhrDp9",
   "item_id": "MLB5799663828",
-  "pdp_url": "https://www.mercadolivre.com.br/lanterna-recarregavel-led-bone-pescaria-ajustavel-ciclismo/up/MLBU3486715239?pdp_filters=item_id%3AMLB5799663828&matt_event_ts=1798565072743&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=160a6dc9-6084-41c5-9e9e-ec50d5ad824a",
+  "pdp_url": "https://www.mercadolivre.com.br/lanterna-recarregavel-led-bone-pescaria-ajustavel-ciclismo/up/MLBU3486715239?pdp_filters=item_id%3AMLB5799663828&matt_event_ts=1798661318432&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=1c28db5e-3dd9-45c0-b24f-618eed43d13c",
   "thumb": [
    "734913-MLB120092661382_112026"
   ],
@@ -485,14 +502,14 @@
   "price": 49.89,
   "old_price": 78.8,
   "discount": "36% OFF",
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Lona 2x2 Azul Impermeavel Piscina Barraca Camping Telhado",
   "category": "Lona",
   "link": "https://meli.la/335cE5E",
   "item_id": "MLB4147378195",
-  "pdp_url": "https://www.mercadolivre.com.br/lona-2x2-azul-impermeavel-piscina-barraca-camping-telhado/p/MLB2082063336?pdp_filters=item_id%3AMLB4147378195&matt_event_ts=1798565074655&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=1ea96aac-968e-4123-9471-7f545035a048",
+  "pdp_url": "https://www.mercadolivre.com.br/lona-2x2-azul-impermeavel-piscina-barraca-camping-telhado/p/MLB2082063336?pdp_filters=item_id%3AMLB4147378195&matt_event_ts=1798661320637&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=7ab6e01b-e341-4f5e-bf40-932e55451a84",
   "thumb": [
    "800679-MLB94138523280_102025"
   ],
@@ -500,30 +517,29 @@
   "price": 21.8,
   "old_price": 32.9,
   "discount": "33% OFF",
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Saco De Dormir Camping Impermeável Usd Confortável 2,10m X 75cm C/ Bolsa De Transporte",
   "category": "Saco de dormir",
   "link": "https://meli.la/2XKrnfN",
   "item_id": "MLB4485109671",
-  "pdp_url": "https://www.mercadolivre.com.br/saco-de-dormir-camping-impermeavel-usd-confortavel-210m-x-75cm-c-bolsa-de-transporte-cor-laranja-e-cinza/p/MLB65598947?pdp_filters=item_id%3AMLB4485109671&matt_event_ts=1798565076557&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=3b947613-efa4-4ff5-91ad-5529a385984c",
+  "pdp_url": "https://www.mercadolivre.com.br/saco-de-dormir-camping-impermeavel-usd-confortavel-210m-x-75cm-c-bolsa-de-transporte-cor-laranja-e-cinza/p/MLB65598947?pdp_filters=item_id%3AMLB4485109671&matt_event_ts=1798661322861&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=c5ab38b8-5897-4889-8198-cf824a12500a",
   "thumb": [
    "753867-MLA106592479744_022026"
   ],
-  "badge": "{black_friday_icon} OFERTA IMPERDÍVEL",
   "ml_title": "Saco De Dormir Camping Impermeável Usd Confortável 2,10m X 75cm C/ Bolsa De Transporte Cor Laranja E Cinza",
   "price": 78.99,
   "old_price": 159.9,
   "discount": "50% OFF",
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Joyfox Saco De Dormir Com Zíper Duplo E Abertura Para Os Braços 210 x 75 cm Verde Conforto, Impermeável E Portátil Para Camping",
   "category": "Saco de dormir",
   "link": "https://meli.la/2kVYYwi",
   "item_id": "MLB5664864988",
-  "pdp_url": "https://www.mercadolivre.com.br/joyfox-saco-de-dormir-com-ziper-duplo-e-abertura-para-os-bracos-220-x-75-cm-verde-conforto-impermeavel-e-portatil-para-camping/p/MLB54006952?pdp_filters=item_id%3AMLB5664864988&matt_event_ts=1798565078520&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=0e516f2f-5b62-4a3e-98f1-d22d515ec342",
+  "pdp_url": "https://www.mercadolivre.com.br/joyfox-saco-de-dormir-com-ziper-duplo-e-abertura-para-os-bracos-220-x-75-cm-verde-conforto-impermeavel-e-portatil-para-camping/p/MLB54006952?pdp_filters=item_id%3AMLB5664864988&matt_event_ts=1798661325062&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=830457d9-2e24-4628-9dd0-ae85a7bd3180",
   "thumb": [
    "957030-MLA99951628937_112025"
   ],
@@ -532,14 +548,14 @@
   "price": 169.99,
   "old_price": 229,
   "discount": "25% OFF",
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Saco De Dormir Ntk Viper Legendários Conforto Em Aventuras Laranja",
   "category": "Saco de dormir",
   "link": "https://meli.la/2TPVvHF",
   "item_id": "MLB4204303095",
-  "pdp_url": "https://produto.mercadolivre.com.br/MLB-4204303095-saco-de-dormir-ntk-viper-legendarios-conforto-em-aventuras-laranja-esquerda-_JM?matt_event_ts=1798565080464&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=b6cd44c7-ff41-4b8f-9e09-5eea93b35fdf",
+  "pdp_url": "https://produto.mercadolivre.com.br/MLB-4204303095-saco-de-dormir-ntk-viper-legendarios-conforto-em-aventuras-laranja-esquerda-_JM?matt_event_ts=1798661327570&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=57371a13-bfaa-44fe-b93e-1776fd98049e",
   "thumb": [
    "874256-MLA106893044318_022026"
   ],
@@ -547,14 +563,14 @@
   "price": 169,
   "old_price": null,
   "discount": null,
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Travesseiro Inflável Para Camping Leve E Dobrável Conforto",
   "category": "Travesseiro",
   "link": "https://meli.la/181N8Cc",
   "item_id": "MLB4369463771",
-  "pdp_url": "https://www.mercadolivre.com.br/travesseiro-inflavel-para-camping-leve-e-dobravel-conforto/up/MLBU3678003667?pdp_filters=item_id%3AMLB4369463771&matt_event_ts=1798565082354&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=44f85370-5396-4ac6-9b4c-329db4d64379",
+  "pdp_url": "https://www.mercadolivre.com.br/travesseiro-inflavel-para-camping-leve-e-dobravel-conforto/up/MLBU3678003667?pdp_filters=item_id%3AMLB4369463771&matt_event_ts=1798661329758&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=0b4f715a-27ff-4668-b557-db8818dc52ca",
   "thumb": [
    "950384-MLB101092128286_122025"
   ],
@@ -563,7 +579,7 @@
   "price": 29.77,
   "old_price": null,
   "discount": null,
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Travesseiro Inflável Camping Viagem Carro Praia Prova D'água",
@@ -586,7 +602,7 @@
   "category": "Tenis",
   "link": "https://meli.la/2nYMff7",
   "item_id": "MLB4653059197",
-  "pdp_url": "https://www.mercadolivre.com.br/tenis-para-legendarios-fila-racer-skytrail-masculino/up/MLBU3946120682?pdp_filters=item_id%3AMLB4653059197&matt_event_ts=1798565086408&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=8b669f57-ea68-4612-9594-5b7b1a87a8fd",
+  "pdp_url": "https://www.mercadolivre.com.br/tenis-para-legendarios-fila-racer-skytrail-masculino/up/MLBU3946120682?pdp_filters=item_id%3AMLB4653059197&matt_event_ts=1798661334356&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=46730b54-5c1a-4a8e-876c-8d4fad42b7ab",
   "thumb": [
    "850976-MLB111407543112_052026"
   ],
@@ -608,7 +624,7 @@
     }
    ]
   },
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Tênis Asics Trabuco Terra 3 Preto E Laranja",
@@ -650,12 +666,11 @@
   "category": "Tenis",
   "link": "https://meli.la/1oN6h3k",
   "item_id": "MLB5271323331",
-  "pdp_url": "https://www.mercadolivre.com.br/tenis-olympikus-corre-trilha-3-masculino-corrida-original/up/MLBU5230987235?pdp_filters=item_id%3AMLB5271323331&matt_event_ts=1797317390317&matt_d2id=69338167-31da-4f34-930f-4de4a45337de&matt_tracing_id=657a723e-f935-4d0f-8e7b-6c1c606506cd",
+  "pdp_url": "https://www.mercadolivre.com.br/tenis-olympikus-corre-trilha-3-masculino-corrida-original/up/MLBU5230987235?pdp_filters=item_id%3AMLB5271323331&matt_event_ts=1798661338844&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=33a1ee27-ff6b-413c-a61f-90989b4f8318",
   "thumb": [
    "680567-MLB118017021755_092026"
   ],
-  "badge": "{black_friday_icon} OFERTA IMPERDÍVEL",
-  "ml_title": "Tênis Olympikus Corre Trilha 3 Masculino Corrida Original Preto Musgo 42 Br",
+  "ml_title": "Tênis Olympikus Corre Trilha 3 Masculino Corrida Original",
   "price": 439.77,
   "old_price": 599.9,
   "discount": "26% OFF",
@@ -673,14 +688,14 @@
     }
    ]
   },
-  "checked_at": "2026-12-15"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Tênis Masculino Gel-sonoma 8 Verde Asics",
   "category": "Tenis",
   "link": "https://meli.la/16RtefK",
   "item_id": "MLB7062769516",
-  "pdp_url": "https://www.mercadolivre.com.br/tenis-masculino-gel-sonoma-8-asics/up/MLBU4190628924?pdp_filters=item_id%3AMLB7062769516&matt_event_ts=1798565092564&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=6af7a4c0-c756-4b70-959a-94d6c9a2c0f3",
+  "pdp_url": "https://www.mercadolivre.com.br/tenis-masculino-gel-sonoma-8-asics/up/MLBU4190628924?pdp_filters=item_id%3AMLB7062769516&matt_event_ts=1798661340960&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=d7c78614-fce2-40ec-b297-502ab55698b0",
   "thumb": [
    "813986-MLB113480279103_062026"
   ],
@@ -702,14 +717,14 @@
     }
    ]
   },
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "2 Pares Meia Poliamida Lupo Corrida Power Anti Bolha Curta",
   "category": "Meias",
   "link": "https://meli.la/1Zua3RH",
   "item_id": "MLB5883881440",
-  "pdp_url": "https://produto.mercadolivre.com.br/MLB-5883881440-2-pares-meia-poliamida-lupo-corrida-power-anti-bolha-curta-_JM?searchVariation=186671872452&matt_event_ts=1798565094520&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=0b894b28-57b7-4466-b812-cc19c802923d",
+  "pdp_url": "https://produto.mercadolivre.com.br/MLB-5883881440-2-pares-meia-poliamida-lupo-corrida-power-anti-bolha-curta-_JM?searchVariation=186671872450&matt_event_ts=1798661343075&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=2bcbf69a-c530-40ef-bf4c-24a3cf1b4d2c",
   "thumb": [
    "795362-MLB96792062061_102025"
   ],
@@ -718,14 +733,14 @@
   "price": 48.21,
   "old_price": 59.9,
   "discount": "19% OFF",
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Kit 3 Camisa Proteção Uv Masculina Segunda Pele Sol",
   "category": "Roupa Termica",
   "link": "https://meli.la/1Q3Dw3A",
   "item_id": "MLB5471819554",
-  "pdp_url": "https://produto.mercadolivre.com.br/MLB-5471819554-kit-3-camisa-proteco-uv-masculina-segunda-pele-sol-_JM?searchVariation=188768535867&matt_event_ts=1798565096496&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=5695e8ec-48cf-4f69-a6f1-e67ae62b27e9",
+  "pdp_url": "https://produto.mercadolivre.com.br/MLB-5471819554-kit-3-camisa-proteco-uv-masculina-segunda-pele-sol-_JM?searchVariation=188768535887&matt_event_ts=1798661345250&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=8fe73a0e-84cd-4af5-8de5-611b34cd89a2",
   "thumb": [
    "991214-MLB118986619036_112026"
   ],
@@ -733,14 +748,14 @@
   "price": 59.9,
   "old_price": 127,
   "discount": "52% OFF",
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Calça Térmica Masculina Legging Esportiva Com Compressão",
   "category": "Roupa Termica",
   "link": "https://meli.la/1juShNY",
   "item_id": "MLB4028637197",
-  "pdp_url": "https://produto.mercadolivre.com.br/MLB-4028637197-calca-termica-masculina-legging-esportiva-com-compresso-_JM?matt_event_ts=1798565098361&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=8fd127cb-535a-4864-bb14-ef84a055b62f",
+  "pdp_url": "https://produto.mercadolivre.com.br/MLB-4028637197-calca-termica-masculina-legging-esportiva-com-compresso-_JM?matt_event_ts=1798661347372&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=b08a1170-1632-4138-a6b2-716b81096529",
   "thumb": [
    "714148-MLB122854047383_122026"
   ],
@@ -748,14 +763,14 @@
   "price": 59.24,
   "old_price": 78.99,
   "discount": "25% OFF",
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Kit 2 Shorts De Compressão P/ Corrida Masculino Térmica",
   "category": "Roupa Termica",
   "link": "https://meli.la/2KvtjPk",
   "item_id": "MLB2150477317",
-  "pdp_url": "https://produto.mercadolivre.com.br/MLB-2150477317-kit-2-shorts-de-compresso-p-corrida-masculino-termica-_JM?searchVariation=174119920536&matt_event_ts=1798565100228&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=78f7d803-9c23-470a-89ea-fb1b7d50da06",
+  "pdp_url": "https://produto.mercadolivre.com.br/MLB-2150477317-kit-2-shorts-de-compresso-p-corrida-masculino-termica-_JM?searchVariation=174119920537&matt_event_ts=1798661349613&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=bc934acb-19ac-4f07-8933-662841765d79",
   "thumb": [
    "906889-MLB88368149898_072025"
   ],
@@ -764,14 +779,14 @@
   "price": 64.99,
   "old_price": 76.29,
   "discount": "14% OFF",
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Tenis Aquático Antiderrapante Neoprene Branquinha Magazine",
   "category": "Tenis",
   "link": "https://meli.la/1Yr12sF",
   "item_id": "MLB3197108973",
-  "pdp_url": "https://produto.mercadolivre.com.br/MLB-3197108973-tenis-aquatico-antiderrapante-neoprene-branquinha-magazine-_JM?searchVariation=182497446051&matt_event_ts=1798565102113&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=faccb338-f518-4904-b392-52121278ad02",
+  "pdp_url": "https://produto.mercadolivre.com.br/MLB-3197108973-tenis-aquatico-antiderrapante-neoprene-branquinha-magazine-_JM?searchVariation=182497446025&matt_event_ts=1798661351681&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=52520d67-f3bb-46d1-9423-65bd51b4a3aa",
   "thumb": [
    "989099-MLB120013808429_102026"
   ],
@@ -780,14 +795,14 @@
   "price": 54.9,
   "old_price": 74.9,
   "discount": "26% OFF",
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Capa De Chuva Com Capuz Ajustável Multifuncional Resistente",
   "category": "Capa de Chuva",
   "link": "https://meli.la/2YXwdi6",
   "item_id": "MLB4812218909",
-  "pdp_url": "https://www.mercadolivre.com.br/capa-de-chuva-com-capuz-ajustavel-multifuncional-resistente/up/MLBU4162127522?pdp_filters=item_id%3AMLB4812218909&matt_event_ts=1798565104136&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=15a1afd8-1e53-442c-bb9a-8d5d753e58c4",
+  "pdp_url": "https://www.mercadolivre.com.br/capa-de-chuva-com-capuz-ajustavel-multifuncional-resistente/up/MLBU4162127522?pdp_filters=item_id%3AMLB4812218909&matt_event_ts=1798661353808&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=b4bee729-fd52-4dc1-aa72-15eb18c430ed",
   "thumb": [
    "650250-MLB112561317350_062026"
   ],
@@ -796,14 +811,14 @@
   "price": 67.99,
   "old_price": 97.13,
   "discount": "30% OFF",
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Power Bank 50.000 mAh Carregador USB Portátil",
   "category": "Powerbank",
   "link": "https://meli.la/139kfzg",
   "item_id": "MLB6768548610",
-  "pdp_url": "https://produto.mercadolivre.com.br/MLB-6768548610-power-bank-50000mah-com-cabos-integrados-p-iphone-e-usb-c-_JM?matt_event_ts=1798565106056&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=d731f193-1539-477b-9e16-f90a77ec4643",
+  "pdp_url": "https://produto.mercadolivre.com.br/MLB-6768548610-power-bank-50000mah-com-cabos-integrados-p-iphone-e-usb-c-_JM?matt_event_ts=1798661355887&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=ea9d91f0-773b-4412-af32-7c93ac4ea701",
   "thumb": [
    "699217-MLA117051677612_102026"
   ],
@@ -811,14 +826,14 @@
   "price": 199,
   "old_price": null,
   "discount": null,
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Power Bank 10000mAh Carregador Portátil Turbo Bahrein",
   "category": "Powerbank",
   "link": "https://meli.la/2tqG1qc",
   "item_id": "MLB4270494135",
-  "pdp_url": "https://www.mercadolivre.com.br/power-bank-10000mah-carregador-portatil-turbo-rapido-universal-celular-melhor-carregador-portatil-compativel-com-iphone-notebook-relogios-android-mac-ios-samsung-apple-10000mah-marca-bahrein/p/MLB60955911?matt_event_ts=1798565107990&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=94f4bb84-fdd9-4a09-bad2-6c8e0a1bceac",
+  "pdp_url": "https://www.mercadolivre.com.br/power-bank-10000mah-carregador-portatil-turbo-rapido-universal-celular-melhor-carregador-portatil-compativel-com-iphone-notebook-relogios-android-mac-ios-samsung-apple-10000mah-marca-bahrein/p/MLB60955911?matt_event_ts=1798661358165&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=9447c101-650d-4668-8b23-185c824fbcba",
   "thumb": [
    "774733-MLA115141469339_072026"
   ],
@@ -827,14 +842,14 @@
   "price": 46.9,
   "old_price": 62.9,
   "discount": "25% OFF",
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Power Bank Tantsa 20000mAh Turbo USB-C 22,5W Preto",
   "category": "Powerbank",
   "link": "https://meli.la/1VR6Xru",
   "item_id": "MLB5210188245",
-  "pdp_url": "https://produto.mercadolivre.com.br/MLB-5210188245-power-bank-tantsa-20000mah-turbo-usb-c-225w-powerbank-preto-_JM?matt_event_ts=1798565109839&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=94fa5bac-a4e6-4a32-b82d-c5b36b7fa60c",
+  "pdp_url": "https://produto.mercadolivre.com.br/MLB-5210188245-power-bank-tantsa-20000mah-turbo-usb-c-225w-powerbank-preto-_JM?matt_event_ts=1798661360434&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=2b7a4ac1-3d00-4e39-b298-a52d51dba189",
   "thumb": [
    "698783-MLA118420349041_092026"
   ],
@@ -842,14 +857,14 @@
   "price": 129.99,
   "old_price": null,
   "discount": null,
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Capa De Chuva Poncho Laranja 100% Impermeável Legendários",
   "category": "Capa de Chuva",
   "link": "https://meli.la/1YDBzr4",
   "item_id": "MLB4815161519",
-  "pdp_url": "https://www.mercadolivre.com.br/capa-de-chuva-poncho-laranja-100-impermeavel-legendarios/up/MLBU4166240200?pdp_filters=item_id%3AMLB4815161519&matt_event_ts=1798565111854&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=6d99d9a9-360a-4b9d-835f-86536b32ca59",
+  "pdp_url": "https://www.mercadolivre.com.br/capa-de-chuva-poncho-laranja-100-impermeavel-legendarios/up/MLBU4166240200?pdp_filters=item_id%3AMLB4815161519&matt_event_ts=1798661362669&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=7b0d43b2-a1ad-42d1-b05d-27f45a1723ed",
   "thumb": [
    "946419-MLB112588896776_062026"
   ],
@@ -871,37 +886,37 @@
     }
    ]
   },
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Capa De Chuva Poncho Compacto Impermeável NTK Laranja",
   "category": "Capa de Chuva",
   "link": "https://meli.la/2XGbtNH",
   "item_id": "MLB4972296385",
-  "pdp_url": "https://www.mercadolivre.com.br/capa-de-chuva-poncho-compacto-impermeavel-ntk-resistente/up/MLBU4499656925?pdp_filters=item_id%3AMLB4972296385&matt_event_ts=1798565113776&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=bf61ac3a-315f-4d6a-877d-ba097e4344b7",
+  "pdp_url": "https://www.mercadolivre.com.br/capa-de-chuva-poncho-compacto-impermeavel-ntk-resistente/up/MLBU4499656925?pdp_filters=item_id%3AMLB4972296385&matt_event_ts=1798661364836&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=f9205860-8de8-48bf-871a-e06e77db2e81",
   "thumb": [
-   "866870-MLB114035295636_072026"
+   "638639-MLB122898981404_122026"
   ],
   "badge": "{black_friday_icon} OFERTA IMPERDÍVEL",
   "ml_title": "Capa De Chuva Poncho Compacto Impermeável Ntk Resistente",
   "price": 27.16,
   "old_price": 39.99,
   "discount": "32% OFF",
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
  },
  {
   "name": "Capa De Chuva Impermeável Profissional Adulto Laranja",
   "category": "Capa de Chuva",
   "link": "https://meli.la/2aBVF3r",
   "item_id": "MLB4482833651",
-  "pdp_url": "https://www.mercadolivre.com.br/capa-de-chuva-impermeavel-profissional-adulto-laranja-pesca/up/MLBU3811774562?pdp_filters=item_id%3AMLB4482833651&matt_event_ts=1798565115782&matt_d2id=0d41365b-2f6c-4c88-ab4b-be008a17662d&matt_tracing_id=9ef7ca6b-6173-49ac-ae27-dc97ae34c712",
+  "pdp_url": "https://www.mercadolivre.com.br/capa-de-chuva-impermeavel-profissional-adulto-laranja-pesca/up/MLBU3811774562?pdp_filters=item_id%3AMLB4482833651&matt_event_ts=1798661366981&matt_d2id=e0479329-28aa-484e-962d-d2345f906173&matt_tracing_id=0f5cc1d5-1e60-4993-8970-39a93cf932a3",
   "thumb": [
    "633346-MLB94465495791_102025"
   ],
   "ml_title": "Capa De Chuva Impermeável Profissional Adulto Laranja Pesca",
-  "price": 145.4,
-  "old_price": 149.9,
-  "discount": "3% OFF",
-  "checked_at": "2026-12-29"
+  "price": 149.9,
+  "old_price": null,
+  "discount": null,
+  "checked_at": "2026-12-30"
  }
 ]
